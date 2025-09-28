@@ -1185,7 +1185,7 @@ workflow:
           max_write_timeout: 0
         title: HTTP リクエスト
         type: http-request
-        url: https://script.google.com/macros/s/AKfycbwpj6zQawFXfPjf8YFGwbj8r3jq-7vkxffGfjAOcZAOswB3jUv1R14oEnnNuo1F7cnt/exec
+        url: YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE
         variables: []
       height: 186
       id: '1758703546680'

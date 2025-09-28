@@ -1,0 +1,25 @@
+# Google Apps Script関連の機密ファイル
+.clasp.json
+**/clasp.json
+
+# 環境変数ファイル
+.env
+.env.local
+.env.production
+
+# ログファイル
+*.log
+
+# 一時ファイル
+.DS_Store
+Thumbs.db
+
+# IDEファイル
+.vscode/
+.idea/
+
+# Node.js関連（将来的に使用する可能性）
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
